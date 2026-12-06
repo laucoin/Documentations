@@ -200,8 +200,8 @@ importers:
         specifier: ^9.1.7
         version: 9.1.7
       mermaid:
-        specifier: ^12.3.0
-        version: 12.3.0
+        specifier: ^12.4.1
+        version: 12.4.1
       prettier:
         specifier: ^3.10.1
         version: 3.10.1
@@ -213,7 +213,7 @@ importers:
         version: 2.0.0-alpha.21(esbuild@0.27.7)(postcss@8.5.33)(typescript@6.0.3)
       vitepress-plugin-mermaid:
         specifier: ^2.0.17
-        version: 2.0.17(mermaid@12.3.0)(vitepress@2.0.0-alpha.21(esbuild@0.27.7)(postcss@8.5.33)(typescript@6.0.3))
+        version: 2.0.17(mermaid@12.4.1)(vitepress@2.0.0-alpha.21(esbuild@0.27.7)(postcss@8.5.33)(typescript@6.0.3))
       vue-eslint-parser:
         specifier: ^10.4.2
         version: 10.4.2(eslint@10.15.0)
@@ -1664,8 +1664,8 @@ packages:
   mdast-util-to-string@4.0.0:
     resolution: {integrity: sha512-0H44vDimn51F0YwvxSJSm0eCDOJTRlmN0R1yBh4HLj9wiV1Dn0QoXGbvFAWj2hSItVTlCmBF1hqKlIyUBVFLPg==}
 
-  mermaid@12.3.0:
-    resolution: {integrity: sha512-4113TdXeLAsMruJ79OpFL5O8+LTFXhQqZ260rF3tgUmiNAtRm4Uume04I+65PRN6yZ69J4f8rVYWW8zRk65UYw==}
+  mermaid@12.4.1:
+    resolution: {integrity: sha512-8uCLCSeow+N6CrNzAB54lbNFipC1DOPXZeOTeSlfvJaNUohg0A9eebmJNxs4Ik/OyEDqmF2thvyCzkwkmNnTtg==}
     engines: {node: '>=22.12.0'}
 
   micromark-core-commonmark@2.0.4:
@@ -3581,7 +3581,7 @@ snapshots:
     dependencies:
       '@types/mdast': 4.0.4
 
-  mermaid@12.3.0:
+  mermaid@12.4.1:
     dependencies:
       '@braintree/sanitize-url': 7.1.2
       '@iconify/utils': 3.1.7
@@ -4088,9 +4088,9 @@ snapshots:
       esbuild: 0.27.7
       fsevents: 2.3.3
 
-  vitepress-plugin-mermaid@2.0.17(mermaid@12.3.0)(vitepress@2.0.0-alpha.21(esbuild@0.27.7)(postcss@8.5.33)(typescript@6.0.3)):
+  vitepress-plugin-mermaid@2.0.17(mermaid@12.4.1)(vitepress@2.0.0-alpha.21(esbuild@0.27.7)(postcss@8.5.33)(typescript@6.0.3)):
     dependencies:
-      mermaid: 12.3.0
+      mermaid: 12.4.1
       vitepress: 2.0.0-alpha.21(esbuild@0.27.7)(postcss@8.5.33)(typescript@6.0.3)
     optionalDependencies:
       '@mermaid-js/mermaid-mindmap': 9.3.0

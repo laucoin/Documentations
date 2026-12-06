@@ -27,7 +27,7 @@
 		"eslint-plugin-simple-import-sort": "^14.0.0",
 		"eslint-plugin-vue": "^10.12.1",
 		"husky": "^9.1.7",
-		"mermaid": "^12.3.0",
+		"mermaid": "^12.4.1",
 		"prettier": "^3.10.1",
 		"typescript-eslint": "^8.72.2",
 		"vitepress": "2.0.0-alpha.21",
